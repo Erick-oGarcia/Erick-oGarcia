@@ -10,7 +10,7 @@
 
 ### 🚀 About Me
 
-I am a **QA Automation Engineer at TOTVS** (retail ERP) with **4+ years** of experience. I build test automation that runs in CI and validates more than the screen — UI, API, and the database underneath.
+I am a **QA Automation Engineer at TOTVS** (retail ERP) with **5+ years** of experience. I build test automation that runs in CI and validates more than the screen — UI, API, and the database underneath.
 
 * 📊 **Result:** 99%+ automated regression coverage on my module — release regression went from **~3 days to ~15 minutes** (180+ scenarios).
 * 🛠️ **Daily stack:** Playwright, Cypress, TestComplete, JavaScript/TypeScript, Oracle PL/SQL, GitHub Actions, Azure DevOps.
