@@ -12,8 +12,8 @@
 
 I am a **QA Automation Engineer at TOTVS** (retail ERP) with **5+ years** of experience. I build test automation that runs in CI and validates more than the screen — UI, API, and the database underneath.
 
-* 📊 **Result:** 99%+ automated regression coverage on my module — release regression went from **~3 days to ~15 minutes** (180+ scenarios).
-* 🛠️ **Daily stack:** Playwright, Cypress, TestComplete, JavaScript/TypeScript, Oracle PL/SQL, GitHub Actions, Azure DevOps.
+* 📊 **Result:** release regression went from **~3 days to ~15 minutes**.
+* 🛠️ **Daily stack:** Playwright, Cypress, TestComplete, JavaScript/TypeScript, Oracle PL/SQL, Azure DevOps.
 * 🏆 **Certified:** ISTQB CTFL 4.0 · Microsoft Azure AI Fundamentals.
 
 ---
@@ -35,7 +35,6 @@ A full-stack quality harness for a real e-commerce app, self-hosted with Docker 
 
 | Project | What it shows |
 | --- | --- |
-| [Playwright-Typescript-Hybrid-Testing](https://github.com/Erick-oGarcia/Playwright-Typescript-Hybrid-Testing) | Playwright + TypeScript, hybrid UI/API design, quality gates |
 | [JavaTestMatrix](https://github.com/Erick-oGarcia/JavaTestMatrix) | Study project — Java, Selenium, TestNG, RestAssured, Allure |
 
 ---
