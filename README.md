@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Erick Garcia</h1>
-<h3 align="center">QA Engineer | Test Automation — Playwright · TypeScript · CI/CD</h3>
+<h3 align="center">QA Automation Engineer (SDET) — Playwright · TypeScript · CI/CD</h3>
 <p align="center"><em>I test the whole stack: UI, API, database and performance.</em></p>
 
 <p align="center">
@@ -10,9 +10,9 @@
 
 ### 🚀 About Me
 
-I am a **QA Automation Engineer at TOTVS** (retail ERP) with **5+ years** of experience. I build test automation that runs in CI and validates more than the screen — UI, API, and the database underneath.
+I am a **QA Automation Engineer (SDET)** with **5+ years** of experience. I work at **TOTVS** on a retail ERP, where I started the team's web and API test automation from scratch. I build test automation that runs in CI and validates more than the screen — UI, API, and the database underneath.
 
-* 📊 **Result:** release regression went from **~3 days to ~15 minutes**.
+* 📊 **Result:** Regression testing of one ERP module took **~3 days** of manual work; now it takes **~15 minutes**.
 * 🛠️ **Daily stack:** Playwright, Cypress, TestComplete, JavaScript/TypeScript, Oracle PL/SQL, Azure DevOps.
 * 🏆 **Certified:** ISTQB CTFL 4.0 · Microsoft Azure AI Fundamentals.
 
@@ -56,14 +56,6 @@ A full-stack quality harness for a real e-commerce app, self-hosted with Docker 
   <img src="https://img.shields.io/badge/-Pact-1F87C1?style=for-the-badge&logo=pact&logoColor=white" alt="Pact" />
   <img src="https://img.shields.io/badge/-Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
   <img src="https://img.shields.io/badge/-Azure%20DevOps-0078D7?style=for-the-badge&logo=azure-devops&logoColor=white" alt="Azure DevOps" />
-</p>
-
----
-
-### 📊 GitHub Activity
-<p align="center">
-  <img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=Erick-oGarcia&show_icons=true&locale=en&layout=compact&theme=radical&hide=html,css" alt="Top Languages" />
-  <img align="center" src="https://github-readme-stats.vercel.app/api?username=Erick-oGarcia&show_icons=true&locale=en&theme=radical&count_private=true" alt="GitHub Stats" />
 </p>
 
 ---
