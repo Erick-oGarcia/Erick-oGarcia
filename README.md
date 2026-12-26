@@ -10,11 +10,16 @@
 
 ### 🚀 About Me
 
-I am a **QA Automation Engineer (SDET)** with **5+ years** of experience. I work at **TOTVS** on a retail ERP, where I started the team's web and API test automation from scratch. I build test automation that runs in CI and validates more than the screen UI, API, and the database underneath.
+ISTQB-certified **QA Automation Engineer (SDET)** with **5+ years** of experience in web, API, desktop, and database testing. At **TOTVS**, I started the team's web and API test automation from scratch for a retail ERP (Consinco product line). I do not rely only on UI checks: I choose the test layer (UI, API, or database) based on risk.
 
-* 📊 **Result:** Regression testing of one ERP module took **~3 days** of manual work; now it takes **~15 minutes**.
-* 🛠️ **Daily stack:** Playwright, Cypress, TestComplete, JavaScript/TypeScript, Oracle PL/SQL, Azure DevOps.
-* 🏆 **Certified:** ISTQB CTFL 4.0 · Microsoft Azure AI Fundamentals.
+Beyond writing code, I take ownership of quality across the team:
+
+* 📊 **Result:** In one ERP module, regression testing went from **~3 days** of manual work to **~15 minutes**.
+* 🔍 **CI/CD & Triage:** I run the automated tests in Azure DevOps and do the failure triage, analyzing the logs to separate real bugs from flaky tests.
+* 🗓️ **Planning:** Every 6 months, I plan what we automate and coordinate the validation of the new version with the Product Owner.
+* 👥 **Training & Review:** I trained less experienced QAs from other squads, and they now automate tests. I also review my teammates' automated tests.
+* 🛠️ **Stack:** Playwright, TypeScript/JavaScript (OOP, Page Object Model), Cypress, TestComplete, Oracle PL/SQL, Postman, Azure DevOps.
+* 🏆 **Certified:** ISTQB CTFL 4.0 · Microsoft Certified: Azure AI Fundamentals (AI-900).
 
 ---
 
@@ -65,5 +70,6 @@ A full-stack quality harness for a real e-commerce app, self-hosted with Docker 
   <a href="https://www.linkedin.com/in/erick-garcia-399b2b161/" target="blank">
     <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="Erick Garcia LinkedIn" height="30" width="40" />
   </a>
-  &nbsp; 📧 **erick.garcia.qa@gmail.com**
+  &nbsp; 📧 <a href="mailto:erick.garcia.qa@gmail.com">erick.garcia.qa@gmail.com</a>
+  &nbsp; 🌐 <a href="https://erick-ogarcia.github.io/">erick-ogarcia.github.io</a>
 </p>
