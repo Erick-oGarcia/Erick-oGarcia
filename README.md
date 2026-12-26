@@ -10,7 +10,7 @@
 
 ### 🚀 About Me
 
-I am a **QA Automation Engineer (SDET)** with **5+ years** of experience. I work at **TOTVS** on a retail ERP, where I started the team's web and API test automation from scratch. I build test automation that runs in CI and validates more than the screen — UI, API, and the database underneath.
+I am a **QA Automation Engineer (SDET)** with **5+ years** of experience. I work at **TOTVS** on a retail ERP, where I started the team's web and API test automation from scratch. I build test automation that runs in CI and validates more than the screen UI, API, and the database underneath.
 
 * 📊 **Result:** Regression testing of one ERP module took **~3 days** of manual work; now it takes **~15 minutes**.
 * 🛠️ **Daily stack:** Playwright, Cypress, TestComplete, JavaScript/TypeScript, Oracle PL/SQL, Azure DevOps.
