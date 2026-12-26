@@ -12,14 +12,15 @@
 
 ISTQB-certified **QA Automation Engineer (SDET)** with **5+ years** of experience in web, API, desktop, and database testing. At **TOTVS**, I started the team's web and API test automation from scratch for a retail ERP (Consinco product line). I do not rely only on UI checks: I choose the test layer (UI, API, or database) based on risk.
 
+* 📊 **Result:** In one ERP module, regression testing went from **~3 days** of manual work to **~15 minutes**.
+* 🛠️ **Stack:** Playwright, TypeScript/JavaScript (OOP, Page Object Model), Cypress, TestComplete, Oracle PL/SQL, Postman, Azure DevOps.
+* 🏆 **Certified:** ISTQB CTFL 4.0 · Microsoft Certified: Azure AI Fundamentals (AI-900).
+
 Beyond writing code, I take ownership of quality across the team:
 
-* 📊 **Result:** In one ERP module, regression testing went from **~3 days** of manual work to **~15 minutes**.
 * 🔍 **CI/CD & Triage:** I run the automated tests in Azure DevOps and do the failure triage, analyzing the logs to separate real bugs from flaky tests.
 * 🗓️ **Planning:** Every 6 months, I plan what we automate and coordinate the validation of the new version with the Product Owner.
 * 👥 **Training & Review:** I trained less experienced QAs from other squads, and they now automate tests. I also review my teammates' automated tests.
-* 🛠️ **Stack:** Playwright, TypeScript/JavaScript (OOP, Page Object Model), Cypress, TestComplete, Oracle PL/SQL, Postman, Azure DevOps.
-* 🏆 **Certified:** ISTQB CTFL 4.0 · Microsoft Certified: Azure AI Fundamentals (AI-900).
 
 ---
 
